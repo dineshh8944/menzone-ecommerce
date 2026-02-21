@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #1a1a2e;
+  color: white;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #1a1a2e; }
+::-webkit-scrollbar-thumb { background: #e94560; border-radius: 4px; }
+
+/* Form inputs dark theme */
+.form-control:focus {
+  background-color: #0f3460 !important;
+  border-color: #e94560 !important;
+  color: white !important;
+  box-shadow: 0 0 0 0.25rem rgba(233, 69, 96, 0.25);
+}
+
+.form-control::placeholder { color: #666; }
+
+/* Bootstrap overrides */
+.dropdown-item:hover {
+  background-color: #0f3460 !important;
+  color: white !important;
+}
+
+.navbar-toggler:focus { box-shadow: none; }
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.container { animation: fadeIn 0.4s ease; }
